@@ -1,4 +1,4 @@
-# ⚽ Transformer Markt
+# ⚽ TRANSFORMER MARKT
 
 > 축구 이적시장 뉴스를 검색하고, LLM으로 핵심 이슈를 구조화해 요약하는 웹 서비스
 
